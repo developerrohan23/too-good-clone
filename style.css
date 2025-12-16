@@ -1,0 +1,585 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     &::selection
+    {
+        background-color: black;
+        color: white;
+    }
+}
+body
+{
+    background-color: #F7F7F7;
+}
+.cursor
+{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background-color: black;
+    position: fixed;
+    background-color: rgb(207, 168, 168);
+    scale: 0;
+    opacity: 0;
+}
+#page1
+{
+    min-height: 100vh;
+    width: 100%;
+    position: relative;
+    padding: 0 1.3vw;
+    padding-top: 18vh;
+}
+#page1 h1
+{
+    font-size: 15.7vw;
+    font-family: Futura;
+    text-transform: uppercase;
+    line-height: 14vw;
+    letter-spacing: -8px;
+}
+#video-container
+{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    margin-top: 1vw;
+    background-color: grey;
+    overflow: hidden;
+}
+#video-container img
+{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    scale: 1.2;
+}
+#video-container div
+{
+    padding: 2vw 1.5vw;
+    position: fixed;
+    z-index: 9;
+    background-color: black;
+    border-radius: 50%;
+    font-size: 0.5vw;
+    cursor: pointer;
+    font-family: Futura;
+    color: #fff;
+    opacity: 0;
+    scale: 0;
+}
+#page2
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 3vw 1vw;
+    min-height: 100vh;
+    width:100%;
+    position: relative;
+}
+#page2 .card
+{
+    height: 100%;
+    width: 31%;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#page2 .card img
+{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    scale: 1.1;
+}
+#page2 .card .dets
+{
+    position: absolute;
+    height: 50px;
+    border-radius: 50px;
+    width: 65%;
+    z-index: 9;
+    background-color: pink;
+
+    &:hover
+    {
+        height: 200px;
+    }
+}
+#page3
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1vw 2vw;
+    padding-right: 8.7vw;
+}
+#page3 h1
+{
+    font-size: 3.5vw;
+    font-family: Futura;
+    text-transform: uppercase;
+    line-height: 3.5vw;
+}
+#page3 p
+{
+    font-size: 1.2vw;
+}
+#page4
+{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10vw 4vw;
+    position: relative;
+}
+.left-book
+{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   
+}
+.right-book
+{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#para
+{
+    text-align: center;
+    margin-top: 10vh;
+}
+#book
+{
+    width: 100%;
+    height: 100%;
+}
+.book1
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+.book2
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     width: 100%;
+    height: 100%;
+}
+.left-book img
+{
+    height: 100%;
+    width: 75%;
+    object-fit:cover ;
+}
+.right-book img
+{
+    height: 100%;
+    width: 100%;
+    object-fit:cover ;
+}
+.bottom-right-book img
+{
+     height: 100%;
+     width: 75%;
+    object-fit:cover ;
+}
+#para1
+{
+    text-align: center;
+}
+#header
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2.8vh 1.5vw;
+    padding-right: 5vw; 
+}
+.left-head h3
+{
+    font-family: Futura;
+    text-transform: uppercase;
+    font-size: 2.05vw;
+    line-height:1.7vw;
+    letter-spacing: 0.1vw;
+}
+.right-head
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#right-btn
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3vw;
+    padding-left: 5vw;
+}
+.right-btn-1
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3vw;
+    height: 3%;
+    width:3%;
+}
+.right-btn-1  img
+{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+#right-btn button
+{
+    background-color: transparent;
+    border: none;
+
+    &:hover
+    {
+        background-color: grey;
+    }
+}
+.line
+{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items:center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 1.5vw;
+}
+#para1st
+{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#para1st p
+{
+    text-transform: uppercase;
+    font-size: 0.9vw;
+}
+#line1st
+{
+    height: 0.2vh;
+    width: 96.9vw;
+    background-color: black;
+}
+.navigation-btns
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6vh 4vw;
+    height: 100%;
+    width: 100%;
+}
+.navs
+{
+    height: 100%;
+}
+#radio-btns
+{
+   transform: scale(1.4);
+}
+.navs p
+{
+    font-size: 1.5vw;
+    font-family: Arial, Helvetica, sans-serif
+}
+#large-head
+{
+    text-align: center;
+    font-family: Futura;
+    font-size: 4.4vw;
+    line-height: 4.7vw;
+    text-transform: uppercase;
+}
+#page5
+{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    padding: 3vh;
+    gap: 10vh;
+}
+#button button
+{
+    height: 8vh;
+    border-radius: 40px;
+    background-color: black;
+    color: white;
+    border: none;
+    font-weight: 700;
+    width: 20vw;
+}
+#p p
+{
+    font-size: 1.2vw;
+    text-align: center;
+    position: relative;
+    bottom: 45px;
+}
+#page6
+{
+    padding: 10vh 2vw;
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 10vw;
+}
+#left-section h2
+{
+    height: 100%;
+    width: 100%;
+    text-transform: uppercase;
+    font-family: Futura;
+}
+#left-section p
+{
+    height: 100%;
+    width: 100%;
+    font-size: 1.2vw;
+    line-height: 3.3vh;
+}
+#left-section button
+{
+    font-family: "ABC Social Mono", "Lucida Sans", Tahoma, nonospaced;
+    border: none;
+    background-color: transparent;
+    margin-top: 3vh;
+    cursor: pointer;
+    font-size: 0.8vw;
+}
+#text
+{
+    padding: 2vw 3vh;
+    width: 100vw;
+    height: 20vh;
+}
+#text input
+{
+    width: 100%;
+    height: 100%;
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    background-color: transparent;
+    border-bottom: 1px solid black;
+    font-size: 5vh;
+    font-family: Futura;
+    text-transform: uppercase;
+    padding: 0px;
+}
+#text input:focus
+{
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    outline: none;
+}
+#right-section
+{
+    height: 90vh;
+    width: 60vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    overflow: hidden;
+}
+#contain1
+{
+    height: 100%;
+    width: 100%;
+}
+#contain1 img
+{
+     height: 100%;
+    width: 100%;
+    object-fit: cover;
+    scale: 1.2;
+}
+#contain2
+{
+     height: 100%;
+    width: 100%;
+}
+#contain2 img
+{
+     height: 100%;
+    width: 100%;
+    object-fit: cover;
+     scale: 1.2;
+}
+#last-second
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10vh 2vw;
+}
+#left
+{
+    display: flex;
+    flex-direction: column;
+    gap: 2vh;
+}
+#list-cont ul li
+{
+    list-style: none;
+}
+#list-cont ul li a
+{
+    text-decoration: none;
+    color: black;
+}
+#right
+{
+    display: flex;
+    flex-direction: column;
+    text-align: right;
+    justify-content: center;
+    gap: 2vh;
+}
+#mid
+{
+    height: 30vh;
+    width: 15vw;
+}
+#circle1
+{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    gap: 0.5vw;
+    align-items: center;
+    justify-content: center;
+}
+#circles
+{
+    height: 90%;
+    width: 45%;
+    background-color: black;
+    border-radius: 50%;
+}
+#cross
+{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#cross1
+{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 50%;
+}
+#cross2
+{
+    display: flex;
+    align-items: center;
+    height: 100%;
+    width: 50%;
+}
+#branch1
+{
+    height: 100%;
+    width: 20%;
+    background-color: black;
+    position: relative;
+    left: 40%;
+    transform: rotate(-45deg);
+}
+#branch2
+{
+    height: 100%;
+    width: 20%;
+    background-color: black;
+    position: relative;
+    transform: rotate(45deg);
+    left: 20%;
+}
+#foot-para
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10vh;
+    padding-bottom: 10vh;
+}
+#foot-para-1
+{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 0.8vw;
+    font-family: "ABC Social Mono", "Lucida Sans", Tahoma, nonospaced;
+    color: rgb(136, 131, 131);
+}
+#foot-para-2 
+{
+    text-align: center;
+    line-height: 1.5vw;
+}
+@media (max-width:600px)
+{
+    #page1
+{
+    position: relative;
+    padding: 0 5vw;
+    padding-top: 30vh;
+}
+    #page1 h1
+{
+    font-size: 16vw;
+    line-height: 14vw;
+    letter-spacing: -5px;
+}
+#video-container
+{
+    height: 25vh;
+    margin-top: 5vw;
+}
+#page2
+{
+    flex-direction: column;
+    padding: 3vw 4vw;
+    min-height: 100vh;
+    width:100%;
+    position: relative;
+}
+}
